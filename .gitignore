@@ -1,0 +1,13 @@
+.env
+.env.*
+node_modules/
+coverage/
+*.log
+*.har
+*.local.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vs
